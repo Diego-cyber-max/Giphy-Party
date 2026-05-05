@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giphy Party</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <h1>Giphy Party 🎉</h1>
+
+    <!-- Form -->
+    <form id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search for GIFs..." required>
+      <button type="submit">Search</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </form>
+
+    <!-- Results -->
+    <div id="gifContainer"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
